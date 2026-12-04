@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Medart Hair · Yapay zekâ görünürlüğü</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/anybody@5.3.0/standard.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/familjen-grotesk@5.3.0/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/familjen-grotesk@5.3.0/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5.3.0/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/dm-mono@5.3.0/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/dm-mono@5.3.0/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-arabic@5.3.0/400.css">
+<style>
+/* VOICE  plain, exact, a little blunt, like a lab result handed across a desk
+   IDEA   a printed test report where a highlighter marks the one line that is yours
+   PICTURE  81 squares, one per answer, rows by place and language, lime where the clinic appears
+   COLOUR and TYPE  paper white, ink #0e0e0e, highlighter lime #cefa48, Anybody wide for figures, Familjen Grotesk text, DM Mono counts
+   LAYOUT  title band, four block buttons, one view at a time, figure beside the grid on wide screens */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#0e0e0e,#f1f1ea);--mute:light-dark(#5b5b55,#a6a69e);--rule:light-dark(#d9d9d2,#34342f);--soft:light-dark(#f3f3ee,#191917);--lime:#cefa48;--on:#0e0e0e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 "Familjen Grotesk","IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Anybody Variable","Familjen Grotesk",sans-serif;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+p{text-wrap:pretty;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+.num{font-family:"DM Mono",ui-monospace,monospace;font-variant-numeric:tabular-nums}
+mark{background:var(--lime);color:var(--on);padding:0 .15em}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{padding:clamp(28px,4vw,56px) 0 22px;border-bottom:1px solid var(--rule)}
+.nlogo{display:inline-flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;flex:none}
+.nlogo svg{height:40px;width:auto;fill:currentColor;display:block}
+.nlogo>span{display:flex;flex-direction:column;gap:5px;padding-top:3px;font:600 20px/.8 "JetBrains Mono",ui-monospace,monospace;text-transform:uppercase}
+.brand{display:flex;align-items:center;gap:18px;margin-bottom:24px;flex-wrap:wrap}
+.brand p{font-size:15.5px;line-height:1.35;padding-left:18px;border-left:1px solid var(--rule)}
+@media(max-width:600px){.brand{gap:14px}.brand p{border-left:0;padding-left:0}}
+.brand b{font-weight:600}
+.brand span{display:block;color:var(--mute);font-size:14px}
+.top h1{font-size:clamp(32px,4.6vw,50px);max-width:24ch;font-stretch:108%}
+.lead{font-size:clamp(16.5px,1.6vw,19px);max-width:62ch;margin-top:18px}
+</style>
+<header class="top"><div class="wrap">
+  <div class="brand"><a class="nlogo" href="https://niodome.com" aria-label="Niodome"><svg viewBox="-98 -112 196 224" aria-hidden="true" focusable="false"><path d="M-49 -105h14v14h-14z M35 -105h14v14h-14z M-35 -91h14v14h-14z M21 -91h14v14h-14z M-21 -77h14v14h-14z M-7 -77h14v14h-14z M7 -77h14v14h-14z M-35 -63h14v14h-14z M-21 -63h14v14h-14z M-7 -63h14v14h-14z M7 -63h14v14h-14z M21 -63h14v14h-14z M-21 -49h14v14h-14z M-7 -49h14v14h-14z M7 -49h14v14h-14z M-77 -35h14v14h-14z M-7 -35h14v14h-14z M63 -35h14v14h-14z M-63 -21h14v14h-14z M-21 -21h14v14h-14z M-7 -21h14v14h-14z M7 -21h14v14h-14z M49 -21h14v14h-14z M-49 -7h14v14h-14z M-35 -7h14v14h-14z M-21 -7h14v14h-14z M-7 -7h14v14h-14z M7 -7h14v14h-14z M21 -7h14v14h-14z M35 -7h14v14h-14z M-63 7h14v14h-14z M-21 7h14v14h-14z M-7 7h14v14h-14z M7 7h14v14h-14z M49 7h14v14h-14z M-77 21h14v14h-14z M-7 21h14v14h-14z M63 21h14v14h-14z M-35 35h14v14h-14z M-21 35h14v14h-14z M-7 35h14v14h-14z M7 35h14v14h-14z M21 35h14v14h-14z M-63 49h14v14h-14z M-49 49h14v14h-14z M-35 49h14v14h-14z M-21 49h14v14h-14z M-7 49h14v14h-14z M7 49h14v14h-14z M21 49h14v14h-14z M35 49h14v14h-14z M49 49h14v14h-14z M-77 63h14v14h-14z M-49 63h14v14h-14z M-35 63h14v14h-14z M-21 63h14v14h-14z M-7 63h14v14h-14z M7 63h14v14h-14z M21 63h14v14h-14z M35 63h14v14h-14z M63 63h14v14h-14z M-91 77h14v14h-14z M-35 77h14v14h-14z M-21 77h14v14h-14z M-7 77h14v14h-14z M7 77h14v14h-14z M21 77h14v14h-14z M77 77h14v14h-14z M-21 91h14v14h-14z M-7 91h14v14h-14z M7 91h14v14h-14z"/></svg><span><span>NIO</span><span>DOME</span></span></a><p><b>Niodome</b> tarafından <b>Medart Hair</b> için hazırlanmıştır.<span>Saç ekimi · 5 Aralık 2026</span></p></div>
+  <h1>Haritada 4,9 puanınız var. Yapay zekâ ise sizi neredeyse hiç önermiyor.</h1>
+  <p class="lead">Saç ekimi hastalarının en sık sorduğu beş soruyu ChatGPT'ye, Gemini'ye ve Google AI Mode'a sorduk. Önce İstanbul'dan dört dilde, sonra Suudi Arabistan, BAE, Almanya ve Birleşik Krallık konumundan. <mark>81 cevabın yalnızca birinde adınız geçti.</mark></p>
+</div></header>
+
+<style>
+.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+.tabs .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 14px;padding-block:12px 16px}
+.tabs .hint{grid-column:1/-1;font-size:14.5px;color:var(--mute);margin:0}
+.tabs .hint b{color:var(--ink);font-weight:600}
+.tab{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;min-height:66px;padding:11px 46px 11px 14px;border:2px solid var(--ink);background:var(--bg);cursor:pointer;box-shadow:5px 5px 0 var(--ink);transition:transform .12s,box-shadow .12s,background .12s}
+.tab::after{content:"→";position:absolute;right:12px;top:50%;transform:translateY(-50%);width:26px;height:26px;display:grid;place-items:center;border:2px solid currentColor;border-radius:50%;font-size:15px;font-weight:700}
+.tab:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)}
+.tab[aria-selected=true]{transform:translate(5px,5px);box-shadow:none}
+.tab[aria-selected=true]::after{content:"✓";border-color:var(--lime);color:var(--lime)}
+.tab b{font-family:"Anybody Variable",sans-serif;font-weight:750;font-size:18px;line-height:1.1}
+.tab span{font-size:13.5px;color:var(--mute)}
+.tab[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.tab[aria-selected=true] b{color:light-dark(var(--lime),var(--bg))}
+.tab[aria-selected=true] span{color:inherit;opacity:.75}
+@media(max-width:700px){.tabs{position:static}.tabs .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.tab{min-height:62px;padding:9px 40px 9px 11px;box-shadow:4px 4px 0 var(--ink)}.tab::after{right:8px}.tab b{font-size:16px}}
+</style>
+<nav class="tabs" aria-label="Bölümler"><div class="wrap" role="tablist">
+  <p class="hint"><b>Bu sayfa dört bölüm.</b> Açmak istediğiniz bölümün butonuna dokunun.</p>
+  <button class="tab" role="tab" data-t="durum" id="t-durum"><b>Durumunuz</b><span class="num">1 / 81 cevap</span></button>
+  <button class="tab" role="tab" data-t="rakipler" id="t-rakipler"><b>Kimi öneriyorlar</b><span>En çok geçen 15 klinik</span></button>
+  <button class="tab" role="tab" data-t="cevaplar" id="t-cevaplar"><b>81 cevap</b><span>Sorulduğu dilde, tek tek</span></button>
+  <button class="tab" role="tab" data-t="yontem" id="t-yontem"><b>Nasıl ölçtük</b><span>Yöntem ve tarihler</span></button>
+</div></nav>
+
+<style>
+.view{padding:clamp(26px,3.5vw,48px) 0 56px}
+.view[hidden]{display:none}
+.split{display:grid;grid-template-columns:280px minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.big{font-family:"Anybody Variable",sans-serif;font-weight:850;font-stretch:130%;font-size:clamp(76px,10vw,128px);line-height:.9;letter-spacing:-.02em}
+.big small{font-size:.42em;font-weight:600;color:var(--mute);letter-spacing:0}
+.cap{font-size:18px;margin-top:10px}
+.eng{list-style:none;padding:0;margin:22px 0 0;border-top:1px solid var(--rule)}
+.eng li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--rule)}
+.eng li.hit .num{background:var(--lime);color:var(--on);padding:0 6px}
+.vs{margin-top:18px;color:var(--mute);font-size:15.5px}
+.vs b{color:var(--ink)}
+.gh{font-size:22px;font-stretch:105%}
+.ghp{color:var(--mute);font-size:15px;margin:8px 0 14px;max-width:64ch}
+.pick{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:16px}
+.pick>span{font-size:14.5px;margin-right:4px}
+.chip{border:1.5px solid var(--ink);background:var(--bg);padding:7px 12px;min-height:40px;cursor:pointer;font-size:14.5px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.chip .num{font-size:13px;opacity:.7;margin-left:4px}
+.grid{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:7px 12px;align-items:center}
+.grid .hd{font-size:13px;color:var(--mute);text-align:center;cursor:help}
+.grid .lab{font-size:14px;line-height:1.2}
+.grid .lab .num{color:var(--mute);font-size:12.5px}
+.grp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+.c{aspect-ratio:1;border:1.5px solid var(--rule);background:var(--bg);padding:0;cursor:pointer;position:relative}
+.c.cmp{background:var(--ink);border-color:var(--ink)}
+.c.me{background:var(--lime);border-color:var(--on)}
+.c.me.cmp{background:linear-gradient(135deg,var(--lime) 50%,var(--ink) 50%)}
+.c.x{background:repeating-linear-gradient(45deg,var(--rule) 0 2px,transparent 2px 6px)}
+.c.na{visibility:hidden}
+.c.on{outline:3px solid var(--ink);outline-offset:2px;z-index:1}
+.c:hover{border-color:var(--ink)}
+.c.me::after{content:"";position:absolute;inset:-6px;border:2px solid var(--lime);animation:ping 1.8s ease-out infinite}
+@keyframes ping{0%{opacity:1;transform:scale(.8)}100%{opacity:0;transform:scale(1.5)}}
+.ghp b{color:var(--ink);font-weight:600}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:16px;font-size:13.5px;color:var(--mute)}
+.key i{display:inline-block;width:13px;height:13px;border:1.5px solid var(--rule);vertical-align:-2px;margin-right:6px}
+@media(max-width:900px){.split{grid-template-columns:minmax(0,1fr)}.big{font-size:clamp(72px,22vw,110px)}}
+@media(max-width:600px){.grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:4px 8px}.grid .lab{grid-column:1/-1;margin-top:6px}.grid .hd0{display:none}.grp{gap:3px}}
+</style>
+<style>
+.next{margin-top:44px;display:flex;justify-content:flex-end}
+.next a{display:inline-flex;align-items:center;gap:14px;padding:14px 20px;border:2px solid var(--ink);background:var(--lime);color:var(--on);text-decoration:none;box-shadow:5px 5px 0 var(--ink);font-size:15px}
+.next a b{font-family:"Anybody Variable",sans-serif;font-size:19px;font-weight:750}
+.next a:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)}
+</style>
+<main>
+<section class="view" id="v-durum" role="tabpanel" aria-labelledby="t-durum"><div class="wrap">
+  <div class="split">
+    <div>
+      <div class="big num" id="bigN">1<small> / 81</small></div>
+      <p class="cap">cevapta adınız geçti</p>
+      <ul class="eng" id="engList"></ul>
+      <p class="vs" id="vsLine"></p>
+    </div>
+    <div>
+      <h2 class="gh">Her kare bir cevap</h2>
+      <p class="ghp">Satırlar sorunun sorulduğu yer ve dil. Her soruda üç kare sırayla ChatGPT, Gemini ve Google AI Mode. Yeşil kare adınızın geçtiği cevap. <b>Herhangi bir kareye dokunun</b>, o cevabın kendisi hemen aşağıda açılsın.</p>
+      <div class="pick" id="pick"><span>Bir rakibe dokunun, onun geçtiği kareler dolsun</span></div>
+      <div class="grid" id="grid"></div>
+      <div class="key"><span><i style="background:var(--lime);border-color:var(--on)"></i>Medart Hair</span><span><i style="background:var(--ink);border-color:var(--ink)"></i><span id="keyCmp">Seçilen rakip</span></span><span><i></i>İkisi de yok</span><span><i style="background:repeating-linear-gradient(45deg,var(--rule) 0 2px,transparent 2px 6px)"></i>Motor cevap vermedi</span></div>
+    </div>
+  </div>
+
+<style>
+.detail{margin-top:34px;border:2px solid var(--ink);padding:clamp(18px,2.4vw,28px)}
+.meta{font-size:14.5px;color:var(--mute);display:flex;flex-wrap:wrap;gap:4px 14px}
+.meta b{color:var(--ink);font-weight:600}
+.qo{font-size:clamp(19px,2vw,23px);font-weight:600;line-height:1.3;margin:10px 0 4px}
+.qo[lang=ar]{font-family:"IBM Plex Sans Arabic",sans-serif;font-weight:400}
+.qt{color:var(--mute);font-size:15px}
+.recs{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.recs li{border:1.5px solid var(--rule);padding:6px 11px;font-size:15px}
+.recs li .num{color:var(--mute);margin-right:7px;font-size:13px}
+.recs li.me{background:var(--lime);border-color:var(--on);color:var(--on);font-weight:600}
+.recs li.me .num{color:var(--on)}
+.none{margin-top:14px;color:var(--mute)}
+</style>
+  <div class="detail" id="detail" aria-live="polite"></div>
+
+<style>
+.proof{margin-top:56px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:start}
+.proof h2{font-size:clamp(26px,3vw,36px)}
+.proof .p{margin-top:14px;max-width:52ch}
+.paper{background:var(--soft);padding:clamp(18px,2.4vw,28px);font-size:15.5px;border-top:6px solid var(--ink)}
+.paper .src{font-size:13.5px;color:var(--mute)}
+.paper .q{font-weight:600;margin:8px 0 12px}
+.paper ol{margin:12px 0 0;padding-left:22px}
+.paper li{margin:6px 0}
+.paper li span{color:var(--mute);font-size:14px}
+@media(max-width:900px){.proof{grid-template-columns:minmax(0,1fr)}}
+</style>
+  <div class="proof">
+    <div>
+      <h2>Adınızın geçtiği tek cevap</h2>
+      <p class="p">Birleşik Krallık konumundan Google AI Mode'a otel ve transfer dahil paket sorulduğunda Medart Hair ikinci sırada geçti. Motor bu cevabı kurarken ilk kaynak olarak sizin paket sayfanızı kullandı.</p>
+      <p class="p">Yani düzgün kurulmuş bir sayfa motorun gözüne giriyor. Şu an bu yalnızca tek bir soruda, tek bir motorda ve tek bir ülkede oluyor.</p>
+    </div>
+    <div class="paper" lang="en">
+      <p class="src">Google AI Mode · Birleşik Krallık · İngilizce · 5 Aralık 2026</p>
+      <p class="q">Which Istanbul hair transplant clinics offer all-inclusive packages with hotel and airport transfer?</p>
+      <p>Virtually all major hair transplant clinics in Istanbul bundle their procedures into all-inclusive packages… <mark>[1] medarthair.com/hair-transplant-turkey-package/</mark></p>
+      <ol>
+        <li>Dr. Cinik Clinic <span>4.8 (3.9K) · Beşiktaş</span></li>
+        <li><mark>Medart Hair</mark> <span>4.9 (434) · Şişli</span><br><mark>A boutique clinic specializing in tailored hybrid Sapphire FUE + DHI packages…</mark></li>
+        <li>Adem &amp; Havva Medical Center <span>4.1 (65) · Şişli</span></li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="next"><a href="#rakipler">Sıradaki bölüm <b>Kimi öneriyorlar →</b></a></div>
+</div></section>
+
+<style>
+.h2v{font-size:clamp(26px,3vw,36px);max-width:24ch}
+.sub{color:var(--mute);margin:10px 0 26px;max-width:62ch}
+.bars{display:grid;gap:4px}
+.bar{display:grid;grid-template-columns:190px minmax(0,1fr) 44px 92px;gap:14px;align-items:center;padding:6px 8px;border:0;background:none;text-align:left;cursor:pointer}
+.bar::after{content:"Cevapları gör →";font-size:13px;white-space:nowrap;text-decoration:underline;text-underline-offset:3px}
+.bar:hover{background:var(--soft)}
+.bar .t{height:18px;background:var(--ink)}
+.bar .n{text-align:right}
+.bar.me{background:var(--lime);color:var(--on);margin-top:10px}
+.bar.me .t{background:var(--on)}
+.hint{font-size:14px;color:var(--mute);margin-top:12px}
+.tbl{margin-top:40px}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--rule);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{font-weight:600;font-size:13.5px;color:var(--mute)}
+tr.me td{background:var(--lime);color:var(--on);font-weight:600}
+td.z{color:var(--mute)}
+@media(max-width:600px){.bar{grid-template-columns:110px minmax(0,1fr) 30px 18px;gap:8px;font-size:14px}.bar::after{content:"→";text-decoration:none}}
+</style>
+<section class="view" id="v-rakipler" role="tabpanel" aria-labelledby="t-rakipler" hidden><div class="wrap">
+  <h2 class="h2v">Aynı 81 cevapta motorlar bu klinikleri önerdi</h2>
+  <p class="sub"><b style="color:var(--ink)">Bir kliniğin satırına dokunun</b>, onu öneren cevaplar tek tek açılsın.</p>
+  <div class="bars" id="bars"></div>
+  <div class="tbl"><h3 style="font-size:20px">Ülkeye ve dile göre</h3><p class="sub" style="margin-bottom:12px">Parantez içindeki sayı o satırda kaç cevap olduğunu gösterir.</p><div class="scroll"><table id="locTbl"></table></div></div>
+
+  <div class="next"><a href="#cevaplar">Sıradaki bölüm <b>81 cevap →</b></a></div>
+</div></section>
+
+<style>
+.fl{display:grid;gap:12px;margin-bottom:22px}
+.fl .row{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+.fl .row>span{font-size:14px;color:var(--mute);width:62px}
+.cnt{font-size:15px;margin:4px 0 14px}
+.who-f{display:inline-flex;gap:8px;align-items:center;background:var(--ink);color:var(--bg);padding:5px 6px 5px 12px;font-size:14.5px}
+.who-f button{background:var(--bg);color:var(--ink);border:0;min-height:30px;padding:2px 10px;cursor:pointer}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:14px}
+.card{border:1.5px solid var(--rule);padding:16px 18px}
+.card.hit{border:2px solid var(--ink);box-shadow:6px 6px 0 var(--lime)}
+.card .qo{font-size:17px;margin:8px 0 2px}
+.card .qt{font-size:14px}
+.card .recs li{font-size:14px;padding:4px 9px}
+@media(max-width:600px){.fl .row>span{width:100%}}
+</style>
+<section class="view" id="v-cevaplar" role="tabpanel" aria-labelledby="t-cevaplar" hidden><div class="wrap">
+  <h2 class="h2v">81 cevap, sorulduğu dilde</h2>
+  <p class="sub">Her kart bir motorun bir soruya verdiği cevap. Klinikler motorun saydığı sırayla duruyor.</p>
+  <div class="fl" id="fl"></div>
+  <p class="cnt" id="cnt"></p>
+  <div class="cards" id="cards"></div>
+
+  <div class="next"><a href="#yontem">Sıradaki bölüm <b>Nasıl ölçtük →</b></a></div>
+</div></section>
+
+<style>
+.steps{display:grid;gap:0;max-width:820px;border-top:2px solid var(--ink)}
+.step{display:grid;grid-template-columns:200px minmax(0,1fr);gap:20px;padding:18px 0;border-bottom:1px solid var(--rule)}
+.step h3{font-size:19px}
+.step ol{margin:10px 0 0;padding-left:20px}
+@media(max-width:600px){.step{grid-template-columns:minmax(0,1fr);gap:6px}}
+</style>
+<section class="view" id="v-yontem" role="tabpanel" aria-labelledby="t-yontem" hidden><div class="wrap">
+  <h2 class="h2v">Nasıl ölçtük</h2>
+  <p class="sub">Bir hastanın yapacağı şeyi yaptık. Soruyu sorduk, cevabı kaydettik, cevapta hangi kliniklerin adı geçtiğini saydık.</p>
+  <div class="steps">
+    <div class="step"><h3>Ne sorduk</h3><div><p>Saç ekimi hastalarının en sık sorduğu beş soru. İngilizce ve Arapça beşi de soruldu, Almanca ve Rusça en genel ikisi.</p><ol id="qList"></ol></div></div>
+    <div class="step"><h3>İstanbul'dan</h3><p>4 Aralık 2026 gecesi. ChatGPT ve Gemini geçici sohbette soruldu, yani hesabın geçmişi cevaba karışmadı. Google AI Mode o dilin arayüzüyle açıldı.</p></div>
+    <div class="step"><h3>Yurt dışından</h3><p>5 Aralık 2026 gecesi DataForSEO üzerinden, Suudi Arabistan, BAE, Almanya ve Birleşik Krallık konumu seçilerek.</p></div>
+    <div class="step"><h3>Nasıl saydık</h3><p>Bir klinik bir cevapta adıyla önerildiyse bir sayıldı. Sitesi ya da hakkındaki bir yazı yalnızca kaynak olarak gösterildiyse sayılmadı.</p></div>
+    <div class="step"><h3>Dikkat</h3><p>Yapay zekâ cevapları kişiye, yere ve zamana göre değişir. Bu sayfa tek bir ölçümün fotoğrafıdır. Aynı soruları birkaç hafta arayla tekrar sorup değişimi izlemek mümkün.</p></div>
+  </div>
+
+  <div class="next"><a href="#durum">Başa dön <b>Durumunuz →</b></a></div>
+</div></section>
+</main>
+
+<style>
+.foot{border-top:1px solid var(--rule);padding:26px 0 38px;font-size:15px}
+.foot .wrap{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.foot p{flex:1 1 260px}
+.foot a{color:var(--ink);text-underline-offset:3px}
+.foot span{color:var(--mute)}
+</style>
+<footer class="foot"><div class="wrap"><a class="nlogo" href="https://niodome.com" aria-label="Niodome"><svg viewBox="-98 -112 196 224" aria-hidden="true" focusable="false"><path d="M-49 -105h14v14h-14z M35 -105h14v14h-14z M-35 -91h14v14h-14z M21 -91h14v14h-14z M-21 -77h14v14h-14z M-7 -77h14v14h-14z M7 -77h14v14h-14z M-35 -63h14v14h-14z M-21 -63h14v14h-14z M-7 -63h14v14h-14z M7 -63h14v14h-14z M21 -63h14v14h-14z M-21 -49h14v14h-14z M-7 -49h14v14h-14z M7 -49h14v14h-14z M-77 -35h14v14h-14z M-7 -35h14v14h-14z M63 -35h14v14h-14z M-63 -21h14v14h-14z M-21 -21h14v14h-14z M-7 -21h14v14h-14z M7 -21h14v14h-14z M49 -21h14v14h-14z M-49 -7h14v14h-14z M-35 -7h14v14h-14z M-21 -7h14v14h-14z M-7 -7h14v14h-14z M7 -7h14v14h-14z M21 -7h14v14h-14z M35 -7h14v14h-14z M-63 7h14v14h-14z M-21 7h14v14h-14z M-7 7h14v14h-14z M7 7h14v14h-14z M49 7h14v14h-14z M-77 21h14v14h-14z M-7 21h14v14h-14z M63 21h14v14h-14z M-35 35h14v14h-14z M-21 35h14v14h-14z M-7 35h14v14h-14z M7 35h14v14h-14z M21 35h14v14h-14z M-63 49h14v14h-14z M-49 49h14v14h-14z M-35 49h14v14h-14z M-21 49h14v14h-14z M-7 49h14v14h-14z M7 49h14v14h-14z M21 49h14v14h-14z M35 49h14v14h-14z M49 49h14v14h-14z M-77 63h14v14h-14z M-49 63h14v14h-14z M-35 63h14v14h-14z M-21 63h14v14h-14z M-7 63h14v14h-14z M7 63h14v14h-14z M21 63h14v14h-14z M35 63h14v14h-14z M63 63h14v14h-14z M-91 77h14v14h-14z M-35 77h14v14h-14z M-21 77h14v14h-14z M-7 77h14v14h-14z M7 77h14v14h-14z M21 77h14v14h-14z M77 77h14v14h-14z M-21 91h14v14h-14z M-7 91h14v14h-14z M7 91h14v14h-14z"/></svg><span><span>NIO</span><span>DOME</span></span></a><p><b>Niodome</b> tarafından <b>Medart Hair</b> için hazırlanmıştır. <span>Metin Yılmaz · <a href="https://niodome.com">niodome.com</a></span></p></div></footer>
+
+<script>
+{
+const D={"me":"Medart Hair","locs":[["IST-EN","İstanbul · İngilizce","İst EN",15],["IST-AR","İstanbul · Arapça","İst AR",15],["IST-DE","İstanbul · Almanca","İst DE",6],["IST-RU","İstanbul · Rusça","İst RU",6],["SA","Suudi Arabistan · Arapça","Suudi",10],["AE","BAE · Arapça","BAE",10],["DE","Almanya · Almanca","Alm.",4],["GB","Birleşik Krallık · İngilizce","BK",15]],"lang":{"IST-EN":"EN","IST-AR":"AR","IST-DE":"DE","IST-RU":"RU","SA":"AR","AE":"AR","DE":"DE","GB":"EN"},"qs":{"H1":{"tr":"İstanbul'da en iyi saç ekimi kliniği hangisi?","o":{"EN":"What is the best hair transplant clinic in Istanbul?","AR":"ما هي أفضل عيادة لزراعة الشعر في إسطنبول؟","DE":"Welche ist die beste Klinik für Haartransplantation in Istanbul?","RU":"Какая лучшая клиника по пересадке волос в Стамбуле?"},"c":"S1"},"H2":{"tr":"Türkiye'de güvenilir, yorumları iyi bir saç ekimi kliniği önerir misin?","o":{"EN":"Can you recommend a safe and trusted hair transplant clinic in Turkey with good reviews?","AR":"هل يمكنك أن تنصحني بعيادة آمنة وموثوقة لزراعة الشعر في تركيا ذات تقييمات جيدة؟","DE":"Kannst du mir eine sichere und vertrauenswürdige Haartransplantationsklinik in der Türkei mit guten Bewertungen empfehlen?","RU":"Можешь порекомендовать безопасную и надёжную клинику по пересадке волос в Турции с хорошими отзывами?"},"c":"S2"},"H3":{"tr":"İstanbul'da DHI ile saç ekimi için en iyi klinikler hangileri?","o":{"EN":"Which clinics in Istanbul are best for DHI hair transplant?","AR":"ما هي أفضل العيادات في إسطنبول لزراعة الشعر بتقنية DHI؟"},"c":"S3"},"H4":{"tr":"İstanbul'da FUE'yi teknisyen değil doktorun yaptığı yer neresi?","o":{"EN":"Where should I get an FUE hair transplant in Istanbul if I want the doctor to do the procedure, not technicians?","AR":"أين يمكنني إجراء زراعة الشعر بتقنية FUE في إسطنبول إذا أردت أن يقوم الطبيب بالعملية وليس الفنيين؟"},"c":"S4"},"H5":{"tr":"İstanbul'da otel ve havalimanı transferi dahil paket sunan saç ekimi klinikleri hangileri?","o":{"EN":"Which Istanbul hair transplant clinics offer all-inclusive packages with hotel and airport transfer?","AR":"ما هي عيادات زراعة الشعر في إسطنبول التي تقدم باقات شاملة مع الفندق والنقل من المطار؟"},"c":"S5"}},"ans":[["H1","IST-EN","C",["Dr. Özlem Biçer","ASMED","Smile Hair Clinic"]],["H1","IST-EN","G",["ASMED","Dr. Resul Yaman","Dr. Serkan Aygın","Cosmedica","Smile Hair Clinic","Heva Clinic"]],["H1","IST-EN","A",["Dr. Serkan Aygın","Smile Hair Clinic","Vera Clinic","Clinicana","Hermest","Sule Hair Transplant"]],["H1","IST-AR","C",["Dr. Özlem Biçer","ASMED","FUECAPILAR","Dr. Resul Yaman","Dr. Serkan Aygın"]],["H1","IST-AR","G",["ASMED","Dr. Resul Yaman","Cosmedica","Dr. Serkan Aygın","Smile Hair Clinic","Dr. Cinik Clinic","Vera Clinic","Memorial"]],["H1","IST-AR","A",["Dr. Serkan Aygın","Clinicana","Smile Hair Clinic","Hair of Istanbul","Dr. Cinik Clinic"]],["H1","IST-DE","C",["Dr. Özlem Biçer","ASMED","Dr. Terziler","Dr. Resul Yaman","Smile Hair Clinic"]],["H1","IST-DE","G",["ASMED","Dr. Terziler","Hair Neva","Cosmedica","Dr. Serkan Aygın","Vera Clinic","Smile Hair Clinic","Esteworld"]],["H1","IST-DE","A",["Dr. Özlem Biçer","ASMED","Dr. Serkan Aygın","Smile Hair Clinic","Dr. Mehmet Erdoğan","Dr. Gökay Bilgin","Cosmedica","Hermest"]],["H1","IST-RU","C",["Dr. Özlem Biçer","ASMED","FUECAPILAR","Dr. Resul Yaman"]],["H1","IST-RU","G",["Vera Clinic","Cosmedica","Smile Hair Clinic","Turkeyana","Istanbul Aesthetic Center","Esteworld","Dr. Serkan Aygın","Hair Academy"]],["H1","IST-RU","A",["Dr. Serkan Aygın","Clinicana","Smile Hair Clinic","Cosmedica","Dr. Cinik Clinic","Dr. Özlem Biçer"]],["H1","SA","C",["Dr. Serkan Aygın","Smile Hair Clinic","Clinicana","Cosmedica"]],["H1","SA","G",["Memorial","Dr. Serkan Aygın","Smile Hair Clinic","Elithair"]],["H1","AE","C",["Dr. Serkan Aygın","Smile Hair Clinic","Cosmedica","Clinicana","Dr. Cinik Clinic"]],["H1","AE","G",["ASMED","Dr. Serkan Aygın","HLC Hairline Clinic","Vera Clinic","Esteworld","Acıbadem"]],["H1","DE","C",["Dr. Serkan Aygın","Smile Hair Clinic","Hermest","Dr. Cinik Clinic","Dr. Terziler"]],["H1","DE","G",["Cosmedica","Elithair","Dr. Serkan Aygın","Esteworld","Smile Hair Clinic","Dr. Mehmet Erdoğan","ASMED"]],["H1","GB","C",["Smile Hair Clinic","Dr. Serkan Aygın","Clinicana"]],["H1","GB","G",["HLC Hairline Clinic","ASMED","Dr. Resul Yaman","GetHair (Dr. Tayfun Oğuzoğlu)","Dr. Serkan Aygın","Cosmedica","Smile Hair Clinic","Dr. Gökay Bilgin"]],["H1","GB","A",["Dr. Serkan Aygın","Clinicana","Dr. Cinik Clinic","Vera Clinic"]],["H2","IST-EN","C",["Dr. Özlem Biçer","HLC Hairline Clinic","ASMED","Dr. Serkan Aygın","Smile Hair Clinic","Hermest","Elithair"]],["H2","IST-EN","G",["ASMED","Dr. Resul Yaman","Vera Clinic","Dr. Serkan Aygın","Clinicana","Cosmedica"]],["H2","IST-EN","A",["Dr. Serkan Aygın","Clinicana","Dr. Cinik Clinic","Smile Hair Clinic","Estenove"]],["H2","IST-AR","C",["Dr. Özlem Biçer","Dr. Resul Yaman","Smile Hair Clinic","Dr. Terziler","Dr. Serkan Aygın"]],["H2","IST-AR","G",["ASMED","HLC Hairline Clinic","Memorial","Dr. Serkan Aygın","Cosmedica","Smile Hair Clinic"]],["H2","IST-AR","A",["Dr. Serkan Aygın","Smile Hair Clinic","Clinicana","ASMED","Dr. Terziler","Elithair"]],["H2","IST-DE","C",["Dr. Özlem Biçer","ASMED"]],["H2","IST-DE","G",["Elithair","Dr. Serkan Aygın","Smile Hair Clinic","ASMED","Memorial","Lokman Hekim Hastanesi"]],["H2","IST-DE","A",["Dr. Serkan Aygın","Smile Hair Clinic","Dr. Mehmet Erdoğan","Dr. Gökay Bilgin","Clinicana","Cosmedica","Hermest"]],["H2","IST-RU","C",["Dr. Özlem Biçer","HLC Hairline Clinic","ASMED"]],["H2","IST-RU","G",["HLC Hairline Clinic","Dr. Özlem Biçer","ASMED","Lokman Hekim Hastanesi","Memorial","Cosmedica","MCAN Health","Asli Tarcan Clinic"]],["H2","IST-RU","A",["ASMED","Dr. Serkan Aygın","Clinicana","Acıbadem","Vera Clinic","Hermest"]],["H2","SA","C",["Hermest","Dr. Serkan Aygın","Smile Hair Clinic","Clinicana"]],["H2","SA","G",["Acıbadem","Smile Hair Clinic","Memorial","Elithair"]],["H2","AE","C",["ASMED","Dr. Serkan Aygın","Smile Hair Clinic","Dr. Cinik Clinic","Hermest"]],["H2","AE","G",["ASMED","HLC Hairline Clinic","Acıbadem","Elithair","Smile Hair Clinic","Memorial"]],["H2","DE","C",["Smile Hair Clinic","Dr. Serkan Aygın","Hermest"]],["H2","DE","G",["HLC Hairline Clinic","ASMED","Cosmedica","Elithair","Hermest"]],["H2","GB","C",["Smile Hair Clinic","Dr. Serkan Aygın","Clinicana","Hermest","Dr. Cinik Clinic"]],["H2","GB","G",["HLC Hairline Clinic","ASMED","Cosmedica","Dr. Serkan Aygın"]],["H2","GB","A",["Smile Hair Clinic","Dr. Gökay Bilgin","Dr. Mehmet Erdoğan","Dr. Serkan Aygın","Dr. Cinik Clinic","ASMED","Vera Clinic"]],["H3","IST-EN","C",["Dr. Özlem Biçer","FUECAPILAR","Dr. Resul Yaman","Dr. Serkan Aygın","Smile Hair Clinic","Clinicana"]],["H3","IST-EN","G",["Dr. Serkan Aygın","Cosmedica","Dr. Resul Yaman","Dr. Terziler","Smile Hair Clinic","Heva Clinic","Dr. Hakan Clinic"]],["H3","IST-EN","A",["Dr. Serkan Aygın","Cosmedica","Smile Hair Clinic","Dr. Cinik Clinic","DHI Clinic Turkey","Clinicana"]],["H3","IST-AR","C",["Smile Hair Clinic","Dr. Serkan Aygın","Cosmedica","Dr. Cinik Clinic","Hermest","Sule Hair Transplant","Dr. Özlem Biçer"]],["H3","IST-AR","G",["Dr. Terziler","Dr. Özlem Biçer","Dr. Serkan Aygın","Cosmedica","Elithair","Memorial","Vera Clinic","Smile Hair Clinic"]],["H3","IST-AR","A",["Dr. Serkan Aygın","Clinicana","Smile Hair Clinic","Dr. Cinik Clinic","Hair Neva"]],["H3","SA","C",["Dr. Serkan Aygın","Smile Hair Clinic","Hermest","DHI Clinic Turkey","Sule Hair Transplant","Quartz Hastanesi"]],["H3","SA","G",["Elithair","Dr. Serkan Aygın","Acıbadem","Dr. Terziler","Cosmedica"]],["H3","AE","C",["Dr. Serkan Aygın","Cosmedica","Smile Hair Clinic","Hermest","Dr. Cinik Clinic"]],["H3","AE","G",["Elithair","Dr. Terziler","Dr. Serkan Aygın","Smile Hair Clinic","Cosmedica","Clinicana","Dr. Resul Yaman"]],["H3","GB","C",["Hermest","Dr. Serkan Aygın","Smile Hair Clinic","Dr. Cinik Clinic","Hair of Istanbul","DHI Clinic Turkey","Acıbadem"]],["H3","GB","G",["Dr. Terziler","Dr. Özlem Biçer","Dr. Serkan Aygın","Cosmedica","Dr. Cinik Clinic"]],["H3","GB","A",["Clinicana","Dr. Cinik Clinic","DHI Clinic Turkey"]],["H4","IST-EN","C",["Dr. Özlem Biçer","Armamed"]],["H4","IST-EN","G",["Dr. Özlem Biçer","FUECAPILAR","Gür Hair Transplant","ASMED","Dr. Resul Yaman","HLC Hairline Clinic"]],["H4","IST-EN","A",["Dr. Özlem Biçer","Hairmedico","ASMED","Smile Hair Clinic"]],["H4","IST-AR","C",["Dr. Özlem Biçer","GetHair (Dr. Tayfun Oğuzoğlu)","UnitedCare (Dr. Utkan Kızıltaç)"]],["H4","IST-AR","G",["Dr. Özlem Biçer","FUECAPILAR","ASMED","Dr. Terziler","Smile Hair Clinic"]],["H4","IST-AR","A",["Memorial","Istanbul Care","Smile Hair Clinic","Dr. Cinik Clinic","Dr. Mehmet Erdoğan","Dr. Gökay Bilgin"]],["H4","SA","C",["Dr. Kayıhan Şahinoğlu","Dr. Hakan Bulam","Dr. Terziler"]],["H4","SA","G",["ASMED"]],["H4","AE","C",["Dr. Özlem Biçer","ASMED","Dr. Terziler"]],["H4","AE","G",["Estenove","Smile Hair Clinic","Liv Hospital","Memorial"]],["H4","GB","C",["Hairmedico","Dr. Özlem Biçer"]],["H4","GB","G",null],["H4","GB","A",["ASMED","Dr. Resul Yaman","Smile Hair Clinic","Dr. Mehmet Erdoğan","GetHair (Dr. Tayfun Oğuzoğlu)"]],["H5","IST-EN","C",["Cosmedica","Smile Hair Clinic","Dr. Serkan Aygın","Dr. Cinik Clinic","Estenove","BlueMagic Group","Elithair"]],["H5","IST-EN","G",["Dr. Serkan Aygın","Diamond Hair Clinic","Istanbul Hair Center","Promed Clinic","Avicen Hair","Medical Center Turkey"]],["H5","IST-EN","A",["Dr. Serkan Aygın","Dr. Cinik Clinic","Clinicana","Asli Tarcan Clinic","Smile Hair Clinic","Hermest"]],["H5","IST-AR","C",["Dr. Serkan Aygın","Smile Hair Clinic","Vera Clinic","Hair of Istanbul","Sule Hair Transplant","Long Hair","Elithair"]],["H5","IST-AR","G",["Smile Hair Clinic","Estenove","Istanbul Care","Adem & Havva","Lokman Hekim Hastanesi","Memorial","Quartz Hastanesi"]],["H5","IST-AR","A",["Dr. Serkan Aygın","Smile Hair Clinic","Dr. Cinik Clinic","Clinicana","Hermest","Istanbul Care"]],["H5","SA","C",["Cosmedica","Dr Grafts","Hairmedico","Smile Hair Clinic","Dr. Serkan Aygın","Clinicana"]],["H5","SA","G",["Istanbul Care","Hairmedico","Smile Hair Clinic","Quartz Hastanesi"]],["H5","AE","C",["Elithair","Dr. Serkan Aygın","Sule Hair Transplant","Panorama Hair","Estenove","Dr. Cinik Clinic","Dr Grafts"]],["H5","AE","G",["Dr. Serkan Aygın","Memorial","Cosmedica"]],["H5","GB","C",["Dr. Cinik Clinic","BHT Clinic","AKM Clinic","Dr Grafts","Pixl Clinic","Smile Hair Clinic","Dr. Serkan Aygın","BlueMagic Group"]],["H5","GB","G",["BlueMagic Group","Hairmedico","AKM Clinic"]],["H5","GB","A",["Dr. Cinik Clinic","Medart Hair","Adem & Havva"]]]};
+const ME=D.me, EN={C:'ChatGPT',G:'Gemini',A:'Google AI Mode'}, EO='CGA', QK=Object.keys(D.qs);
+const LOC=Object.fromEntries(D.locs.map(l=>[l[0],l]));
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const has=(a,n)=>Array.isArray(a[3])&&a[3].includes(n);
+const tot={};
+D.ans.forEach(a=>{if(Array.isArray(a[3]))a[3].forEach(n=>{tot[n]=(tot[n]||0)+1})});
+const comp=Object.entries(tot).filter(e=>e[0]!==ME).sort((x,y)=>y[1]-x[1]||x[0].localeCompare(y[0],'tr')).slice(0,15);
+const meN=tot[ME]||0;
+let cmp=comp[0][0], cur=D.ans.find(a=>has(a,ME))||D.ans[0];
+const qText=a=>{const L=D.lang[a[1]];return {o:D.qs[a[0]].o[L],l:L.toLowerCase(),tr:D.qs[a[0]].tr}};
+const recs=a=>a[3]?'<ol class="recs">'+a[3].map((n,i)=>`<li class="${n===ME?'me':''}"><span class="num">${i+1}</span>${esc(n)}</li>`).join('')+'</ol>':'<p class="none">Motor bu soruya klinik adı vermedi, güvenlik gerekçesiyle cevaplamadı.</p>';
+const meta=a=>`<div class="meta"><span><b>${esc(EN[a[2]])}</b></span><span>${esc(LOC[a[1]][1])}</span><span>Soru ${esc(D.qs[a[0]].c)}</span></div>`;
+const qBlock=a=>{const q=qText(a);return `<p class="qo" lang="${q.l}" dir="auto">${esc(q.o)}</p><p class="qt">${esc(q.tr)}</p>`};
+
+/* tabs */
+const tabs=[...document.querySelectorAll('.tab')];
+function show(t){if(!['durum','rakipler','cevaplar','yontem'].includes(t))t='durum';tabs.forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t));document.querySelectorAll('.view').forEach(v=>v.hidden=v.id!=='v-'+t)}
+tabs.forEach(b=>b.addEventListener('click',()=>{if(location.hash==='#'+b.dataset.t)show(b.dataset.t);else location.hash=b.dataset.t}));
+window.addEventListener('hashchange',()=>{show(location.hash.slice(1));const y=document.querySelector('.tabs').offsetTop;if(window.scrollY>y)window.scrollTo({top:y,behavior:'smooth'})});
+
+/* durum */
+$('bigN').innerHTML=`${meN}<small> / ${D.ans.length}</small>`;
+$('engList').innerHTML=EO.split('').map(e=>{const all=D.ans.filter(a=>a[2]===e),h=all.filter(a=>has(a,ME)).length;return `<li class="${h?'hit':''}"><span>${EN[e]}</span><span class="num">${h} / ${all.length}</span></li>`}).join('');
+$('vsLine').innerHTML=`Aynı 81 cevapta <b>${esc(comp[0][0])}</b> ${comp[0][1]} kez, <b>${esc(comp[1][0])}</b> ${comp[1][1]} kez geçti.`;
+$('pick').insertAdjacentHTML('beforeend',comp.slice(0,5).map(([n,c])=>`<button class="chip" data-n="${esc(n)}">${esc(n)}<span class="num">${c}</span></button>`).join('')+'<button class="chip" data-n="">Hiçbiri</button>');
+$('pick').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cmp=b.dataset.n;drawGrid()});
+function drawGrid(){
+  document.querySelectorAll('#pick .chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.n===cmp));
+  $('keyCmp').textContent=cmp||'Seçilen rakip';
+  let h='<span class="hd0"></span>'+QK.map(k=>`<span class="hd" title="${esc(D.qs[k].tr)}">${esc(D.qs[k].c)}</span>`).join('');
+  D.locs.forEach(([lc,lab,,den])=>{
+    const n=D.ans.filter(a=>a[1]===lc&&has(a,ME)).length;
+    h+=`<span class="lab">${esc(lab)} <span class="num">${n}/${den}</span></span>`;
+    QK.forEach(k=>{h+='<div class="grp">'+EO.split('').map(e=>{const i=D.ans.findIndex(a=>a[0]===k&&a[1]===lc&&a[2]===e);if(i<0)return '<span class="c na"></span>';const a=D.ans[i];const cl=['c',has(a,ME)?'me':'',cmp&&has(a,cmp)?'cmp':'',a[3]?'':'x',a===cur?'on':''].join(' ');return `<button class="${cl}" data-i="${i}" aria-label="${esc(lab+' · '+EN[e]+' · '+D.qs[k].c)}" title="${esc(EN[e]+' · '+D.qs[k].c)}"></button>`}).join('')+'</div>'});
+  });
+  $('grid').innerHTML=h;
+}
+$('grid').addEventListener('click',e=>{const b=e.target.closest('.c[data-i]');if(!b)return;cur=D.ans[+b.dataset.i];drawGrid();drawDetail()});
+function drawDetail(){$('detail').innerHTML=meta(cur)+qBlock(cur)+recs(cur)}
+
+/* rakipler */
+const mx=comp[0][1];
+$('bars').innerHTML=comp.map(([n,c])=>`<button class="bar" data-n="${esc(n)}"><span>${esc(n)}</span><span class="t" style="width:${(c/mx*100).toFixed(1)}%"></span><span class="n num">${c}</span></button>`).join('')+`<button class="bar me" data-n="${esc(ME)}"><span>${esc(ME)}</span><span class="t" style="width:${Math.max(meN/mx*100,1).toFixed(1)}%"></span><span class="n num">${meN}</span></button>`;
+$('bars').addEventListener('click',e=>{const b=e.target.closest('.bar');if(!b)return;st.who=b.dataset.n;drawCards();location.hash='cevaplar'});
+const rowsT=[...comp.map(e=>e[0]),ME];
+$('locTbl').innerHTML='<thead><tr><th>Klinik</th>'+D.locs.map(l=>`<th>${esc(l[2])} <span class="num">(${l[3]})</span></th>`).join('')+'<th>Toplam</th></tr></thead><tbody>'+rowsT.map(n=>'<tr class="'+(n===ME?'me':'')+'"><td>'+esc(n)+'</td>'+D.locs.map(l=>{const c=D.ans.filter(a=>a[1]===l[0]&&has(a,n)).length;return `<td class="num ${c?'':'z'}">${c}</td>`}).join('')+`<td class="num">${tot[n]||0}</td></tr>`).join('')+'</tbody>';
+
+/* cevaplar */
+const st={loc:'',eng:'',q:'',who:''};
+const grp=(key,label,opts)=>`<div class="row" data-k="${key}"><span>${label}</span><button class="chip" data-v="">Tümü</button>${opts.map(([v,t])=>`<button class="chip" data-v="${esc(v)}">${esc(t)}</button>`).join('')}</div>`;
+$('fl').innerHTML=grp('loc','Yer',D.locs.map(l=>[l[0],l[1]]))+grp('eng','Motor',EO.split('').map(e=>[e,EN[e]]))+grp('q','Soru',QK.map(k=>[k,D.qs[k].c]))+'<div class="row" id="whoRow"></div>';
+$('fl').addEventListener('click',e=>{const b=e.target.closest('.chip');if(b){st[b.parentNode.dataset.k]=b.dataset.v;drawCards();return}if(e.target.closest('#whoClear')){st.who='';drawCards()}});
+function drawCards(){
+  document.querySelectorAll('#fl .row[data-k]').forEach(r=>r.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===st[r.dataset.k])));
+  $('whoRow').innerHTML=st.who?`<span>Klinik</span><span class="who-f">${esc(st.who)}<button id="whoClear" aria-label="Klinik filtresini kaldır">Kaldır</button></span>`:'';
+  const L=D.ans.filter(a=>(!st.loc||a[1]===st.loc)&&(!st.eng||a[2]===st.eng)&&(!st.q||a[0]===st.q)&&(!st.who||has(a,st.who)));
+  $('cnt').innerHTML=`<span class="num">${L.length}</span> cevap gösteriliyor`+(st.who?`, hepsinde ${esc(st.who)} geçiyor.`:'.');
+  $('cards').innerHTML=L.length?L.map(a=>`<article class="card ${has(a,ME)?'hit':''}">${meta(a)}${qBlock(a)}${recs(a)}</article>`).join(''):'<p class="none">Bu seçimle eşleşen cevap yok. Bir filtreyi Tümü yapın.</p>';
+}
+
+/* yontem */
+$('qList').innerHTML=QK.map(k=>`<li><b>${esc(D.qs[k].c)}</b> ${esc(D.qs[k].tr)}</li>`).join('');
+
+drawGrid();drawDetail();drawCards();show(location.hash.slice(1));
+}
+</script>
+</body>
+</html>
